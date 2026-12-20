@@ -16,8 +16,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/enz/pentobi.git
-        tag: v31.1
-        commit: c1e28f4a28f29053607f2cbee9abca8bc52450c7
+        tag: v32.0
+        commit: 8cac139fc3ada437e0823b7f4efb42f6d8c55a97
         x-checker-data:
           type: git
           tag-pattern: ^(v[\d.]+)$
